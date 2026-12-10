@@ -1,0 +1,16 @@
+RICE FARMERS TRACK BIGAS DAILY - full source (all stages together)
+
+1) Open PowerShell. Go to a folder you can find, for example the Desktop:
+     cd "$HOME\Desktop"
+2) Make a fresh Expo project (type y if it asks to proceed):
+     npx create-expo-app@latest rice-app
+     cd rice-app
+3) In the rice-app folder, DELETE the template's "app" folder AND the "src" folder.
+4) Unzip this zip. Copy these into rice-app: app, src, supabase, .env.example, SETUP-STAGE4.md
+5) Make a copy of .env.example and rename the copy to .env, then paste your Supabase URL and publishable key
+   (see SETUP-STAGE4.md). You can skip this for now: the app works without it.
+6) In the rice-app terminal, run these one at a time:
+     npm install @supabase/supabase-js react-native-url-polyfill
+     npx expo install @react-native-async-storage/async-storage expo-router react-native-safe-area-context expo-status-bar @expo/vector-icons react-native-svg expo-linear-gradient expo-notifications expo-print expo-sharing react-native-web react-dom @expo/metro-runtime expo-linking expo-constants react-native-screens
+     npx expo start --web -c
+7) To edit in VS Code: File > Open Folder > Desktop > rice-app

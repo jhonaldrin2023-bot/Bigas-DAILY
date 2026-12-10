@@ -2,6 +2,6 @@
   "expo": {
     "scheme": "bigasdaily",
     "plugins": ["expo-router"],
-    "web": { "bundler": "metro" }
+    "web": { "bundler": "metro", "output": "single" }
   }
 }
